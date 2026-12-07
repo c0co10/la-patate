@@ -34,6 +34,9 @@
     "name":"Lepatat",
     "path":"sprites/Lepatat/Lepatat.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"Lepatat",
+    "path":"sprites/Lepatat/Lepatat.yy",
+  },
   "visible":true,
 }
